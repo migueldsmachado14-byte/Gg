@@ -1,0 +1,6 @@
+{
+  "name": "Atire a bola ao gol",
+  "description": "Jogo 3D mobile de futebol com armas, balas gigantes, skins, acessórios, 4 arenas, 4 climas, amigos com ID único, voz, chat, torneio mata-mata e gráficos realistas.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
